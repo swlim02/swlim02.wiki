@@ -6,3 +6,4 @@ Welcome to the swlim02 wiki!
 # TODO List
 1. [[Data 가공 해서 필요 정보 제공하는 function 개발]]
 2. 트랜드 보여주는 View 개발
+3. [[건물, 층 view 이쁜이 작업]]
