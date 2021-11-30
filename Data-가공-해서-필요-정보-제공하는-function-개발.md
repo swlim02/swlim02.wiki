@@ -1,0 +1,72 @@
+<DB Schema>
+
+time(30분단위) | bdNumber* | bdName | capacity | occupancy
+ 
+time(30분단위) | bdNumber* | floor* | capacity | occupancy
+
+time(30분단위) | bdNumber* | floor* | roomNumber* | className | classStartTime | classEndTime | capacity | occupancy
+
+(식당도 동일하게 처리), (속도 향상을 위해서 중복정보 사용, 정규화 지양), (*PK)
+
+<Interface> (실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에 _bq를 붙여서 구분)
+
+getBuildingCrowdDensity(bdNumber) {return BuildingCrowdDensity}
+
+BuildingCrowdDensity
+{
+   "bdNumber": "301",
+   "bdName": "제1공학관",
+   "floors" : [
+      { 
+      "floor" : 1,
+      "capacity" : 180,
+      "occupancy" : 90
+      },
+      {
+      "floor" : 2,
+      "capacity" : 100,
+      "occupancy" : 10
+      },
+      {
+      "floor" : 3,
+      "capacity" : 200,
+      "occupancy" : 23
+      }
+   ]
+}
+
+getFloorDensity(bdNumber, floor) {return FloorCrowdDensity}
+
+FloorCrowdDensity
+{
+   "bdName" : "제1공학관",
+   "floor" : 1,
+   "children" : [
+      { 
+      "roomNumber" : 101,
+      "capacity" : 20,
+      "occupancy" : 5,
+      "className" : "현수님찬양",
+      "classStartTime" : "TEXT시간",
+      "classEndTime" :  "TEXT시간"
+      },
+      { 
+      "roomNumber" : 102,
+      "capacity" : 50,
+      "occupancy" : 22,
+      "className" : "현수님찬양",
+      "classStartTime" : "TEXT시간",
+      "classEndTime" :  "TEXT시간"
+      },
+      { 
+      "roomNumber" : 103,
+      "capacity" : 100,
+      "occupancy" : 0,
+      "className" : "현수님찬양",
+      "classStartTime" : "TEXT시간",
+      "classEndTime" :  "TEXT시간"
+      }
+}
+
+<TODO> 
+Trend 정보를 읽어오기위한 인터페이스는 추가로 디자인 해야 함.
