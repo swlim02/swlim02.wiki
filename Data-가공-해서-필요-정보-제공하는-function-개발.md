@@ -13,7 +13,7 @@ _실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_
 
     enumerateBuildingCrowdDensitySummary {return BuildingCrowdDensitySummary_arr}
     
-    BuildingCrowdDensitySummary_arr
+    BuildingCrowdDensitySummary_arr=
     [{"bdNumber": "301","bdName": "제1공학관",capacity" : 1800,"occupancy" : 900,
        "latitude" : 37.45016, "longitude" : 126.95259},
      {"bdNumber": "302","bdName": "제2공학관",capacity" : 1100,"occupancy" : 100, 
@@ -23,7 +23,7 @@ _실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_
     
     getBuildingCrowdDensity(bdNumber) {return BuildingCrowdDensity}
 
-    BuildingCrowdDensity
+    BuildingCrowdDensity=
     {
        "bdNumber": "301",
        "bdName": "제1공학관",
@@ -48,7 +48,7 @@ _실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_
 
     getFloorDensity(bdNumber, floor) {return FloorCrowdDensity}
 
-    FloorCrowdDensity
+    FloorCrowdDensity=
     { 
        "bdName" : "제1공학관", 
        "floor" : 1,
