@@ -5,7 +5,7 @@
 
 
 # TODO List
-1. [[Data 가공 해서 필요 정보 제공하는 function 개발]]
+1. [[Data 가공 해서 필요 정보 제공하는 function 개발]] => 개발한 부분 "TODO @hskim" 로 검색하면 찾을 수 있습니다.
 2. [[트랜드 보여주는 View 개발]]
 3. [[건물, 층 view 이쁜이 작업]]
 4. 지도에 level bar draw 그리고 건물정보 읽어서 전체 서울대 레벨 표시하기
