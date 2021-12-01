@@ -14,11 +14,13 @@ _실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_
     enumerateBuildingCrowdDensitySummary {return BuildingCrowdDensitySummary_arr}
     
     BuildingCrowdDensitySummary_arr
-    [{"bdNumber": "301","bdName": "제1공학관",capacity" : 1800,"occupancy" : 900, "latitude" : 37.45016, "longitude" : 126.95259},
-     {"bdNumber": "302","bdName": "제2공학관",capacity" : 1100,"occupancy" : 100, "latitude" : 37.44887, "longitude" : 126.95265},
-     {"bdNumber": "33","bdName": "공학관4",capacity" : 777,"occupancy" : 367, "latitude" : 37.45625, "longitude" : 126.95084}]
+    [{"bdNumber": "301","bdName": "제1공학관",capacity" : 1800,"occupancy" : 900,
+       "latitude" : 37.45016, "longitude" : 126.95259},
+     {"bdNumber": "302","bdName": "제2공학관",capacity" : 1100,"occupancy" : 100, 
+       "latitude" : 37.44887, "longitude" : 126.95265},
+     {"bdNumber": "33","bdName": "공학관4",capacity" : 777,"occupancy" : 367, 
+       "latitude" : 37.45625, "longitude" : 126.95084}]
     
-
     getBuildingCrowdDensity(bdNumber) {return BuildingCrowdDensity}
 
     BuildingCrowdDensity
