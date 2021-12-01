@@ -11,6 +11,14 @@ time(30분단위) | bdNumber* | floor* | roomNumber* | className | classStartTim
 # Interface 
 _실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_ '_bq'를 붙여서 구분_
 
+    getUniversityCrowdDensity() {return UniversityCrowdDensity}
+
+    UniversityCrowdDensity=
+    {
+       "capacity" : 180000,
+       "occupancy" : 90000
+    }
+
     enumerateBuildingCrowdDensitySummary {return BuildingCrowdDensitySummary_arr}
     
     BuildingCrowdDensitySummary_arr=
