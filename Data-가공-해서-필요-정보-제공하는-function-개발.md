@@ -85,7 +85,40 @@ _실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_
           "classStartTime" : "TEXT시간",
           "classEndTime" :  "TEXT시간"
           }
+       ]
     }
 
 # TODO 
 Trend 정보를 읽어오기위한 인터페이스는 추가로 디자인 해야 함.
+
+    getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} // date format: 2013-10-21
+
+    getHalfHourTrendOfBuildingCrowdDensity(date) {return HalfHourTrend}
+
+    getHalfHourTrendOfBuildingFloorDensity(date) {return HalfHourTrend}
+
+    getHalfHourTrendOfBuildingRoomDensity(date) {return HalfHourTrend}
+
+    HalfHourTrend=  // 9:00~18:00 
+    {
+       "capacity" : 300000,
+       "occupancy_trend" : [ //per 30 mins
+          20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000, 
+          20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000 ]
+    }
+
+    getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend} // Date format: 2013-10-21
+
+    getDayTrendOfBuildingCrowdDensity(startDate,endDate) {return DayTrend}
+
+    getDayTrendOfBuildingFloorDensity(startDate,endDate) {return DayTrend}
+
+    getDayTrendOfBuildingRoomDensity(startDate,endDate) {return DayTrend}
+
+    DayTrend=  // startDay ~ endDay
+    {
+       "capacity" : 300000,
+       "occupancy_trend" : [ // per day
+          20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000, 
+          20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000 ]
+    }
