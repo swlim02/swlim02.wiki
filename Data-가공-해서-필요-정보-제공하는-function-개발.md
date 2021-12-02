@@ -100,13 +100,13 @@ _바코드로 정보를 읽어오는 경우 함수이름 마지막에_ '_bq'를 
 
     getHalfHourTrendOfBuildingRoomDensity(date) {return HalfHourTrend}
 
-    HalfHourTrend=  // 9:00~18:00 
+    HalfHourTrend=  // 9:30~
     {
        "capacity" : 300000,
-       "reserve_occupancy_trend" : [ //per 30 mins
+       "reserve_occupancy_trend" : [ //per 15 mins
           20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000, 
           20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000 ],
-       "bq_occupancy_trend" : [ //per 30 mins
+       "bq_occupancy_trend" : [ //per 15 mins
           20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000, 
           20000, 30000, 10000, 20000, 30000, 10000, 20000, 30000, 10000 ]
     }
