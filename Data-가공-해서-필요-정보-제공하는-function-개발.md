@@ -9,8 +9,10 @@ time(30분단위) | bdNumber* | floor* | roomNumber* | className | classStartTim
 (식당도 동일하게 처리), (속도 향상을 위해서 중복정보 사용, 정규화 지양), (*PK)
 
 # Interface 
-_실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_ '_bq'를 붙여서 구분_
+_바코드로 정보를 읽어오는 경우 함수이름 마지막에_ '_bq'를 붙여서 구분_
 
+### 현재 밀집도 얻어오는 interfaces
+ 
     getUniversityCrowdDensity() {return UniversityCrowdDensity}
 
     UniversityCrowdDensity=
@@ -88,8 +90,7 @@ _실시간 바코드로 정보를 읽어오는 경우 함수이름 마지막에_
        ]
     }
 
-# TODO 
-Trend 정보를 읽어오기위한 인터페이스는 추가로 디자인 해야 함.
+### 밀집도 트랜드 얻어오는 interfaces
 
     getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} // date format: 2013-10-21
 
