@@ -113,11 +113,11 @@ _바코드로 정보를 읽어오는 경우 함수이름 마지막에_ '_bq'를 
 
     getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend} // Date format: 2013-10-21
 
-    getDayTrendOfBuildingCrowdDensity(startDate,endDate) {return DayTrend}
+    getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend}
 
-    getDayTrendOfBuildingFloorDensity(startDate,endDate) {return DayTrend}
+    getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend}
 
-    getDayTrendOfBuildingRoomDensity(startDate,endDate) {return DayTrend}
+    getDayTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, startDate,endDate) {return DayTrend}
 
     DayTrend=  // startDay ~ endDay
     {
