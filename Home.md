@@ -6,7 +6,7 @@
 
 # TODO List
 1. [[Data 가공 해서 필요 정보 제공하는 function 개발]] => TODO @hskim
-2. [[트랜드 보여주는 View 개발]] + 토글, 날짜변경 => TODO @ghjeong
+2. [[트랜드 보여주는 View 개발]] + 토글 => TODO @ghjeong (Done12/6)
 3. [[건물, 층 view 이쁜이 작업]] => TODO @swlim (Done12/2)
 4. 지도에 level bar draw 그리고 건물정보 읽어서 전체 서울대 레벨 표시하기 => TODO @swlim (Done12/2)
 5. 레벨 변경시 level bar 변경, 건물, 층, 트랜드 모두 변경 ( 전체 이벤트 연결시켜야함) => TODO @ghjeong (Done 12/2)
