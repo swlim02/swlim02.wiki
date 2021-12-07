@@ -45,18 +45,18 @@
 // => @ghjeong  (~12/7)
 
 ### ~ 12/7
-* 함수개발시 실제데이터로 연결 => @swlim, @ghjeong
+* 함수개발시 실제데이터로 연결 => @swlim, @ghjeong (Done)
 * 거리두기 단계 변경시 MapContainer 다시그리기 => @swlim (~12/7) (Done)
 * getUniversityCrowdDensity() 개발 => @swlim (Done)
 * enumerateBuildingCrowdDensitySummary() 개발 => @swlim (Done)
-* getBuildingCrowdDensity(bdNumber) 개발 => @ghjeong
-* getFloorDensity(bdNumber, floor) 개발 => @ghjeong
+* getBuildingCrowdDensity(bdNumber) 개발 => @ghjeong (Done)
+* getFloorDensity(bdNumber, floor) 개발 => @ghjeong (Done)
 * 룸에 마우스 오버시 수업정보 보여주기 => 시간남으면...
 * SNUBuildingCrowdDensityInfo_Wed 만들기 => @hskim
-* SNUBuildingCrowdDensityInfo_x (나머지) 만들기 => 주말에
+* SNUBuildingCrowdDensityInfo_x (나머지) 만들기 => 주말에 @hskim
 * SNUFloorCrowdDensityInfo_Wed (룸정보포함)만들기 => @hskim
-* SNUFloorCrowdDensityInfo_x (나머지) (룸정보포함) 만들기 => 주말에
-* SNUCrowdDensityTrendInfo 만들기 (2개파일로) => @hskim
+* SNUFloorCrowdDensityInfo_x (나머지) (룸정보포함) 만들기 => 주말에 @hskim
+* SNUCrowdDensityTrendInfo 만들기 => @hskim
 * getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} => @swlim (Done)
 * getHalfHourTrendOfBuildingCrowdDensity(bdNumber, date) {return HalfHourTrend} => @swlim (Done)
 * getHalfHourTrendOfBuildingFloorDensity(bdNumber, floor, date) {return HalfHourTrend} => @swlim (Done)
