@@ -51,7 +51,7 @@
 * enumerateBuildingCrowdDensitySummary() 개발 => @swlim (Done)
 * getBuildingCrowdDensity(bdNumber) 개발 => @ghjeong (Done)
 * getFloorDensity(bdNumber, floor) 개발 => @ghjeong (Done)
-* 룸에 마우스 오버시 수업정보 보여주기 => 시간남으면...
+* 룸에 마우스 오버시 수업정보 보여주기 => 시간남으면... => @swlim (Done)
 * SNUBuildingCrowdDensityInfo_Wed 만들기 => @hskim
 * SNUBuildingCrowdDensityInfo_x (나머지) 만들기 => 주말에 @hskim
 * SNUFloorCrowdDensityInfo_Wed (룸정보포함)만들기 => @hskim
@@ -65,7 +65,7 @@
 * getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend} => @swlim (Done)
 * getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend} => @swlim (Done)
 * getDayTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, startDate,endDate) {return DayTrend} => @swlim (Done)
-* PPT 작성 => @hskim
+* PPT 작성 => @swlim
 * 데모 준비 => @swlim
 
 ### 12/8 ~
