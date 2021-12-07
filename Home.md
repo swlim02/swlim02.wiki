@@ -49,24 +49,24 @@
 * 거리두기 단계 변경시 MapContainer 다시그리기 => @swlim (~12/7) (Done)
 * getUniversityCrowdDensity() 개발 => @swlim (Done)
 * enumerateBuildingCrowdDensitySummary() 개발 => @swlim (Done)
-* getBuildingCrowdDensity(bdNumber) 개발 =>
-* getFloorDensity(bdNumber, floor) 개발 => 
-* 룸에 마우스 오버시 수업정보 보여주기 =>
+* getBuildingCrowdDensity(bdNumber) 개발 => @ghjeong
+* getFloorDensity(bdNumber, floor) 개발 => @ghjeong
+* 룸에 마우스 오버시 수업정보 보여주기 => 시간남으면...
 * SNUBuildingCrowdDensityInfo_Wed 만들기 => @hskim
-* SNUBuildingCrowdDensityInfo_x (나머지) 만들기
-* SNUFloorCrowdDensityInfo_Wed (룸정보포함)만들기 
-* SNUFloorCrowdDensityInfo_x (나머지) (룸정보포함) 만들기
-* SNUCrowdDensityTrendInfo 만들기 => @hskim
-* getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} 
-* getHalfHourTrendOfBuildingCrowdDensity(bdNumber, date) {return HalfHourTrend}
-* getHalfHourTrendOfBuildingFloorDensity(bdNumber, floor, date) {return HalfHourTrend}
-* getHalfHourTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, date) {return HalfHourTrend}
-* getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend}
-* getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend}
-* getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend}
-* getDayTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, startDate,endDate) {return DayTrend}
-* PPT 작성  
-* 데모 준비 
+* SNUBuildingCrowdDensityInfo_x (나머지) 만들기 => 주말에
+* SNUFloorCrowdDensityInfo_Wed (룸정보포함)만들기 => @hskim
+* SNUFloorCrowdDensityInfo_x (나머지) (룸정보포함) 만들기 => 주말에
+* SNUCrowdDensityTrendInfo 만들기 (2개파일로) => @hskim
+* getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} => @swlim
+* getHalfHourTrendOfBuildingCrowdDensity(bdNumber, date) {return HalfHourTrend} => @swlim
+* getHalfHourTrendOfBuildingFloorDensity(bdNumber, floor, date) {return HalfHourTrend} => @swlim
+* getHalfHourTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, date) {return HalfHourTrend} => @swlim
+* getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend} => @ghjeong
+* getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend} => @ghjeong
+* getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend} => @ghjeong
+* getDayTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, startDate,endDate) {return DayTrend} => @ghjeong
+* PPT 작성 => @hskim
+* 데모 준비 => @swlim
 
 ### 12/8 ~
 * 보고서 작성
