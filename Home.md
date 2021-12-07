@@ -57,10 +57,10 @@
 * SNUFloorCrowdDensityInfo_Wed (룸정보포함)만들기 => @hskim
 * SNUFloorCrowdDensityInfo_x (나머지) (룸정보포함) 만들기 => 주말에
 * SNUCrowdDensityTrendInfo 만들기 (2개파일로) => @hskim
-* getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} => @swlim
-* getHalfHourTrendOfBuildingCrowdDensity(bdNumber, date) {return HalfHourTrend} => @swlim
-* getHalfHourTrendOfBuildingFloorDensity(bdNumber, floor, date) {return HalfHourTrend} => @swlim
-* getHalfHourTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, date) {return HalfHourTrend} => @swlim
+* getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} => @swlim (Done)
+* getHalfHourTrendOfBuildingCrowdDensity(bdNumber, date) {return HalfHourTrend} => @swlim (Done)
+* getHalfHourTrendOfBuildingFloorDensity(bdNumber, floor, date) {return HalfHourTrend} => @swlim (Done)
+* getHalfHourTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, date) {return HalfHourTrend} => @swlim (Done)
 * getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend} => @ghjeong
 * getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend} => @ghjeong
 * getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend} => @ghjeong
