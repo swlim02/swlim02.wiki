@@ -39,6 +39,7 @@
 ## 12/6 기준 TODO List
 * [[Data 가공 해서 필요 정보 제공하는 function 개발]] =>  TODO @hskim , @swlim
 * TrendView 날짜/주간 변경 버튼 구현 및 실제 데이터 연결 => @ghjeong (~12/7)
+* 거리두기 단계 변경시 MapContainer 다시그리기 => @swlim (~12/7) (Done)
 * FloorOccu.js 에서 
 // TODO 실제 선택한 층 정보를 이용하여
 // getFloorDensity(bdNumber, floor) 호출하여 roomData를 얻어야함.
