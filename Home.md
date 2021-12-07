@@ -39,15 +39,34 @@
 ## 12/6 기준 TODO List
 * [[Data 가공 해서 필요 정보 제공하는 function 개발]] =>  TODO @hskim , @swlim
 * TrendView 날짜/주간 변경 버튼 구현 및 실제 데이터 연결 => @ghjeong (~12/7)
-* 거리두기 단계 변경시 MapContainer 다시그리기 => @swlim (~12/7) (Done)
 * FloorOccu.js 에서 
 // TODO 실제 선택한 층 정보를 이용하여
 // getFloorDensity(bdNumber, floor) 호출하여 roomData를 얻어야함.
 // => @ghjeong  (~12/7)
 
 ### ~ 12/7
+* 함수개발시 실제데이터로 연결 => @swlim, @ghjeong
+* 거리두기 단계 변경시 MapContainer 다시그리기 => @swlim (~12/7) (Done)
+* getUniversityCrowdDensity() 개발 => @swlim (Done)
+* enumerateBuildingCrowdDensitySummary() 개발 => @swlim (Done)
+* getBuildingCrowdDensity(bdNumber) 개발 =>
+* getFloorDensity(bdNumber, floor) 개발 => 
+* 룸에 마우스 오버시 수업정보 보여주기 =>
+* SNUBuildingCrowdDensityInfo_Wed 만들기 => @hskim
+* SNUBuildingCrowdDensityInfo_x (나머지) 만들기
+* SNUFloorCrowdDensityInfo_Wed (룸정보포함)만들기 
+* SNUFloorCrowdDensityInfo_x (나머지) (룸정보포함) 만들기
+* SNUCrowdDensityTrendInfo 만들기 => @hskim
+* getHalfHourTrendOfUniversityCrowdDensity(date) {return HalfHourTrend} 
+* getHalfHourTrendOfBuildingCrowdDensity(bdNumber, date) {return HalfHourTrend}
+* getHalfHourTrendOfBuildingFloorDensity(bdNumber, floor, date) {return HalfHourTrend}
+* getHalfHourTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, date) {return HalfHourTrend}
+* getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend}
+* getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend}
+* getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend}
+* getDayTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, startDate,endDate) {return DayTrend}
 * PPT 작성  
 * 데모 준비 
 
-### ~ 12/8
+### 12/8 ~
 * 보고서 작성
