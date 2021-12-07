@@ -61,10 +61,10 @@
 * getHalfHourTrendOfBuildingCrowdDensity(bdNumber, date) {return HalfHourTrend} => @swlim (Done)
 * getHalfHourTrendOfBuildingFloorDensity(bdNumber, floor, date) {return HalfHourTrend} => @swlim (Done)
 * getHalfHourTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, date) {return HalfHourTrend} => @swlim (Done)
-* getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend} => @ghjeong
-* getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend} => @ghjeong
-* getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend} => @ghjeong
-* getDayTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, startDate,endDate) {return DayTrend} => @ghjeong
+* getDayTrendOfUniversityCrowdDensity(startDate,endDate) {return DayTrend} => @swlim (Done)
+* getDayTrendOfBuildingCrowdDensity(bdNumber, startDate,endDate) {return DayTrend} => @swlim (Done)
+* getDayTrendOfBuildingFloorDensity(bdNumber, floor, startDate,endDate) {return DayTrend} => @swlim (Done)
+* getDayTrendOfBuildingRoomDensity(bdNumber, floor, roomNumber, startDate,endDate) {return DayTrend} => @swlim (Done)
 * PPT 작성 => @hskim
 * 데모 준비 => @swlim
 
